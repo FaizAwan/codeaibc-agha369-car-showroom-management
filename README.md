@@ -1,2 +1,5 @@
-# codeaibc-agha369-car-showroom-management
-Blank HTML project by Muhammad Masna
+# Blank HTML project
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/car-showroom-management/
